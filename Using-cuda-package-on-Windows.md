@@ -9,9 +9,11 @@ The problem can be relatively easily solved by replacing the linker binary with 
 
 For convienience I extracted the `ld.exe` binary from the package and uploaded it here: https://github.com/mwu-tow/cuda/raw/fixed-ld/ld.exe
 
-**The binary that needs to be replaced is located in the `GHC_PATH\mingw\x86_64-w64-mingw32\bin\` directory. **
+**The binary that needs to be replaced is located in the `GHC_PATH\mingw\x86_64-w64-mingw32\bin\` directory. It is enough to download the file from link below and use it to overwrite your `ld.exe`.**
 
 There is one more copy of `ld.exe` in `GHC_PATH\mingw\bin\` — it can be replaced as well, though it does not seem to be used.
+
+Please note that having another MinGW installation in `PATH` before the one shipped with GHC may break things, particularly if you mix 32/64-bit distributions of MinGW and GHC. 
 
 For the full discussion about the bug see:
 * cuda package bugtracker: https://github.com/tmcdonell/cuda/issues/31
